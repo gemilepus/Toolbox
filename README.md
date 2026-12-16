@@ -155,6 +155,7 @@ Name | Type | Description
 *Other*
 Name | Type | Description
 ---- | ---- | ----
+[Aspose.BarCode Apps](https://products.aspose.app/barcode/family/) | Online | Read and Generate many types of barcodes online. Barcode Applications support QR, 1D, 2D, Postal barcodes and many other types.
 [timeanddate](https://www.timeanddate.com/date/weeknumber.html) | Online | Week Number Calculator: What Week of the Year Is It?
 [Firefox Relay](https://relay.firefox.com/) | Online | Firefox Relay⁩ makes it easy to create email aliases, aliases that forward to your real inbox
 [doitsujin/dxvk](https://github.com/doitsujin/dxvk) | Windows | Vulkan-based implementation of D3D9, D3D10 and D3D11 for Linux / Wine
